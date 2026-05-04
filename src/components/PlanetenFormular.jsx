@@ -36,6 +36,7 @@ function PlanetenFormular({ planetHinzufuegen }) {
       terrain: "",
       bevoelkerung: ""
     });
+    
   };
 
   return (
